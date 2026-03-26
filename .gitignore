@@ -1,0 +1,5 @@
+.env
+cloudflare.log
+n8n_data/
+node_modules/
+*.msi
